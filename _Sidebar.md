@@ -4,7 +4,7 @@
   <li>👥 멤버</li>
   <li>🙋 우리 팀의 약속</li>
 </ul>
-<h2><a href="https://github.com/scseong/motitube/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD">기능 목록</a></h2>
+<h2><a href="https://github.com/scseong/motitube/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D">기능 목록</a></h2>
 <ul>
   <li><a href="https://github.com/scseong/motitube/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D#%ED%95%84%EC%88%98%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD">필수요구사항</a></li>
   <li><a href="https://github.com/scseong/motitube/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D#%EC%84%A0%ED%83%9D%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD">선택요구사항</a></li>
