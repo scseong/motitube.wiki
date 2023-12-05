@@ -10,7 +10,7 @@
   <li>필수요구사항</li>
   <li>선택요구사항</li>
 </ul>
-<h2><a href="https://github.com/nbcamp-react/movie-app/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C">개발 문서</a></h2>
+<h2>개발 문서</h2>
 <ul>
   <li><a href="https://github.com/scseong/motitube/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">코드 컨벤션</a></li>
   <li><a href="https://github.com/scseong/motitube/wiki/%EA%B9%83-%EC%A0%84%EB%9E%B5">깃 전략</a></li>
