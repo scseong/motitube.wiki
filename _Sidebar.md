@@ -1,4 +1,4 @@
-<h2><a href="https://github.com/nbcamp-react/scseong/motitube/wiki">소개</a></h2>
+<h2><a href="https://github.com/scseong/motitube/wiki">소개</a></h2>
 <ul>
   <li>🎉 팀명</li>
   <li>👥 멤버</li>
