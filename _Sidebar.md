@@ -6,8 +6,8 @@
 </ul>
 <h2><a href="https://github.com/scseong/motitube/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD">기능 목록</a></h2>
 <ul>
-  <li>필수요구사항</li>
-  <li>선택요구사항</li>
+  <li><a href="https://github.com/scseong/motitube/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D#%ED%95%84%EC%88%98%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD">필수요구사항</a></li>
+  <li><a href="https://github.com/scseong/motitube/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D#%EC%84%A0%ED%83%9D%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD">선택요구사항</a></li>
 </ul>
 <h2>개발 문서</h2>
 <ul>
