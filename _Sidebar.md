@@ -3,7 +3,6 @@
   <li>🎉 팀명</li>
   <li>👥 멤버</li>
   <li>🙋 우리 팀의 약속</li>
-  <li>⭐ 우리 팀의 목표</li>
 </ul>
 <h2><a href="https://github.com/scseong/motitube/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD">기능 목록</a></h2>
 <ul>
